@@ -5,12 +5,8 @@
     .minimum_zig_version = "0.16.0",
     .dependencies = .{
         .r4os_protocol_netdns = .{
-            .url = "https://github.com/R4OSDev/r4os-protocol-netdns/archive/31b7c5cd786832fe252794edb0de05532fdf1fad.tar.gz",
-            .hash = "r4os_protocol_netdns-0.1.2-eHNSIM6eAABCgQ9TPWhFiLw22AO6jeLH1uNBUh0oDZWI",
-        },
-        .r4os_sdk = .{
-            .url = "https://github.com/R4OSDev/r4os-sdk/archive/09dfbac633e9132a2f85ae77536a7d66106266c3.tar.gz",
-            .hash = "r4os_sdk-0.64.242-NnPzAmrkGgJkR_UOsahhLRMDGzcKF_os0tGM1fjv5f_X",
+            .url = "https://github.com/R4OSDev/r4os-protocol-netdns/archive/035b88534583887e626c8973d3fb7ad86ca03b04.tar.gz",
+            .hash = "r4os_protocol_netdns-0.1.2-eHNSID2eAABXmodLm3ZsigLGb8VH_IffdkcvWSJDi-28",
         },
     },
     .paths = .{
